@@ -1,4 +1,5 @@
-# 2D Ising Model Simulation
+# Archived -- superseded by a multi-core version
+## 2D Ising Model Simulation
 
 A real-time interactive simulation of the two-dimensional ferromagnetic Ising model,
 written in C17 using SDL2. Implements both the Metropolis single-spin-flip algorithm
